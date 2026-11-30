@@ -43,3 +43,4 @@ Pages are linked without ".html" (for example `/platform`, `/contact`). GitHub P
 ## Redirects for removed pages
 
 Pages from the previous site (old articles, newsletters, use cases, free trial, support) are kept as small redirect files that send visitors to the home page and are excluded from search (`noindex`, canonical to `/`). `404.html` does the same for any other address that no longer exists. These files are not in `sitemap.xml`.
+
